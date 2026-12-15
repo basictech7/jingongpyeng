@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>(주)베이직테크 최진철 이사 자택 안내</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+        }
+        body {
+            background-color: #f0f2f5;
+            color: #1a202c;
+            line-height: 1.5;
+            padding-bottom: 40px;
+        }
+
+        /* 상단 헤더 (네이비 & 골드 포인트) */
+        header {
+            background-color: #13294b;
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px 34px;
+            border-bottom: 4px solid #d4af37;
+        }
+        header h1 {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        /* 메인 컨테이너 */
+        .container {
+            max-width: 540px;
+            margin: -18px auto 0;
+            padding: 0 14px;
+        }
+
+        /* 주소 배지 */
+        .address-banner {
+            background-color: #1e3a6d;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        /* 진입 강조 안내 배지 */
+        .notice-badge {
+            background-color: #f4c430;
+            color: #13294b;
+            text-align: center;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+        }
+
+        /* 콘텐츠 카드 */
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            border: 1px solid #e2e8f0;
+        }
+
+        /* 안내 이미지 */
+        .guide-img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+            border: 1px solid #cbd5e0;
+        }
+        .img-caption {
+            text-align: center;
+            font-size: 12px;
+            color: #718096;
+            margin-top: 8px;
+        }
+
+        /* 주차 및 공동현관 출입 안내 박스 */
+        .info-box {
+            border: 2px solid #13294b;
+            border-radius: 10px;
+            padding: 16px;
+            background-color: #ffffff;
+            margin-bottom: 18px;
+        }
+        .info-box h2 {
+            font-size: 16px;
+            font-weight: 800;
+            color: #13294b;
+            text-align: center;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .info-list {
+            list-style: none;
+            font-size: 14px;
+            color: #2d3748;
+        }
+        .info-list li {
+            position: relative;
+            padding-left: 14px;
+            margin-bottom: 8px;
+            font-weight: 600;
+            word-break: keep-all;
+        }
+        .info-list li:last-child {
+            margin-bottom: 0;
+        }
+        .info-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #13294b;
+            font-weight: bold;
+        }
+        .pw-highlight {
+            display: inline-block;
+            background-color: #edf2f7;
+            color: #c53030;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+
+        /* 원터치 버튼 그룹 */
+        .btn-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 14px 10px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 800;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.1s, opacity 0.2s;
+        }
+        .btn:active {
+            transform: scale(0.98);
+            opacity: 0.85;
+        }
+        .btn-naver {
+            background-color: #03C75A;
+            color: #ffffff;
+        }
+        .btn-kakao {
+            background-color: #FEE500;
+            color: #191919;
+        }
+        .btn-tmap {
+            background-color: #2B7FFF;
+            color: #ffffff;
+        }
+        .btn-call {
+            background-color: #2b6cb0;
+            color: #ffffff;
+        }
+        .btn-copy {
+            width: 100%;
+            background-color: #4a5568;
+            color: #ffffff;
+            padding: 13px;
+            font-size: 14px;
+        }
+
+        /* 푸터 */
+        footer {
+            text-align: center;
+            margin-top: 24px;
+            font-size: 12px;
+            color: #718096;
+        }
+        footer strong {
+            color: #c53030;
+            font-weight: 800;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>(주)베이직테크 최진철 이사 자택 안내</h1>
+    </header>
+
+    <div class="container">
+        <!-- 주소 배너 -->
+        <div class="address-banner">
+            📍 한강풍경채 어바니티 106동 408호
+        </div>
+
+        <!-- 진입 강조 배지 -->
+        <div class="notice-badge">
+            ※ 아파트 정문에서 우측 방문자 게이트로 진입
+        </div>
+
+        <!-- 최종 안내 이미지 영역 -->
+        <div class="card">
+            <!-- 저장하신 최종 이미지 파일명에 맞게 src 경로를 수정해 주세요 -->
+            <img src="guide_image.png" alt="한강풍경채 어바니티 정문 및 지하주차장 이동 경로 안내" class="guide-img">
+            <p class="img-caption">※ 이미지를 두 손가락으로 확대하여 상세 경로를 확인하실 수 있습니다.</p>
+        </div>
+
+        <!-- 주차 및 공동현관 출입 안내 -->
+        <div class="info-box">
+            <h2>🚘 주차 및 공동현관 출입 안내</h2>
+            <ul class="info-list">
+                <li>정문에서 방문자 게이트 진입 후 직진하여 지하주차장 내려와 좌회전 후 좌회전</li>
+                <li>공동 현관에서 공동비번: <span class="pw-highlight">#408 → #0174</span></li>
+            </ul>
+        </div>
+
+        <!-- 지도 및 전화 연결 버튼 -->
+        <div class="btn-grid">
+            <a href="https://map.naver.com/v5/search/%ED%95%9C%EA%B0%95%ED%92%8D%EA%B2%BD%EC%B1%84%20%EC%96%B4%EB%B0%94%EB%8B%88%ED%8B%B0" target="_blank" class="btn btn-naver">
+                🟩 네이버 지도
+            </a>
+            <a href="https://map.kakao.com/link/search/%ED%95%9C%EA%B0%95%ED%92%8D%EA%B2%BD%EC%B1%84%20%EC%96%B4%EB%B0%94%EB%8B%88%ED%8B%B0" target="_blank" class="btn btn-kakao">
+                💛 카카오맵
+            </a>
+            <a href="tmap://search?name=%ED%95%9C%EA%B0%95%ED%92%8D%EA%B2%BD%EC%B1%84%20%EC%96%B4%EB%B0%94%EB%8B%88%ED%8B%B0" class="btn btn-tmap">
+                🚘 T맵 (T map)
+            </a>
+            <a href="tel:010-8283-8663" class="btn btn-call">
+                📞 전화 연결
+            </a>
+        </div>
+
+        <!-- 주소 복사 버튼 -->
+        <button onclick="copyAddress()" class="btn btn-copy">
+            📋 주소 복사하기 (한강풍경채 어바니티 106동 408호)
+        </button>
+
+        <footer>
+            <strong>BT</strong> BASICTECH Co., Ltd. | 010-8283-8663
+        </footer>
+    </div>
+
+    <script>
+        function copyAddress() {
+            const address = "한강풍경채 어바니티 106동 408호";
+            navigator.clipboard.writeText(address).then(() => {
+                alert("주소가 클립보드에 복사되었습니다.\n" + address);
+            }).catch(() => {
+                alert("복사에 실패했습니다. 주소를 직접 복사해 주세요.");
+            });
+        }
+    </script>
+
+</body>
+</html>
